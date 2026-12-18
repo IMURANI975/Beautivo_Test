@@ -1,0 +1,22 @@
+{
+  "name": "beautivo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Marketplace platform for salon and beauty professionals",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server",
+    "migrate:server": "npm run migrate --prefix server",
+    "test": "npm run test --prefix client && npm run test --prefix server",
+    "lint": "npm run lint --prefix client && npm run lint --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
