@@ -45,7 +45,7 @@ const COMPANY_LINKS = [
 const SOCIAL_LINKS = [
   { href: 'https://www.instagram.com/beautivo250/', label: 'Beautivo on Instagram', Icon: InstagramIcon },
 
-  { href: 'www.tiktok.com/@beautivo250', label: 'Beautivo on TikTok', Icon: TikTokIcon },
+  { href: 'https://www.tiktok.com/@beautivo250', label: 'Beautivo on TikTok', Icon: TikTokIcon },
   { href: 'https://x.com/beautivo250', label: 'Beautivo on X', Icon: XIcon },
 ];
 
