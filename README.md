@@ -2,13 +2,6 @@
 
 Marketplace platform connecting customers with individual salon and beauty professionals.
 
-**Demo accounts**
-
-| Role | Email | Password |
-|------|-------|----------|
-| Admin | `admin@beautivo.local` | `AdminPass123!` |
-| Worker | `amina.diallo@beautivo.local` | `Beautivo123!` |
-
 All seeded professionals (`server/scripts/seedProfessionals.js`) share the worker password above.
 
 ## Tech Stack
