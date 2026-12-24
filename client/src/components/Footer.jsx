@@ -43,10 +43,10 @@ const COMPANY_LINKS = [
 ];
 
 const SOCIAL_LINKS = [
-  { href: 'https://instagram.com/beautivo', label: 'Beautivo on Instagram', Icon: InstagramIcon },
-  { href: 'https://facebook.com/beautivo', label: 'Beautivo on Facebook', Icon: FacebookIcon },
-  { href: 'https://tiktok.com/@beautivo', label: 'Beautivo on TikTok', Icon: TikTokIcon },
-  { href: 'https://x.com/beautivo', label: 'Beautivo on X', Icon: XIcon },
+  { href: 'https://www.instagram.com/beautivo250/', label: 'Beautivo on Instagram', Icon: InstagramIcon },
+
+  { href: 'www.tiktok.com/@beautivo250', label: 'Beautivo on TikTok', Icon: TikTokIcon },
+  { href: 'https://x.com/beautivo250', label: 'Beautivo on X', Icon: XIcon },
 ];
 
 const TRUST_POINTS = [
@@ -219,7 +219,7 @@ export default function Footer() {
                   <MailIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
                   <span>
                     <span className="block text-brand-100/50">Email us</span>
-                    <span className="text-brand-100">hello@beautivo.com</span>
+                    <span className="text-brand-100">noreplybeautivo@.com</span>
                   </span>
                 </a>
               </li>
@@ -231,7 +231,7 @@ export default function Footer() {
                   <PhoneIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
                   <span>
                     <span className="block text-brand-100/50">Call us</span>
-                    <span className="text-brand-100">+1 (555) 010-2020</span>
+                    <span className="text-brand-100">+250 7917 - 0544</span>
                   </span>
                 </a>
               </li>
@@ -246,7 +246,7 @@ export default function Footer() {
                 <ClockIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
                 <span>
                   <span className="block text-brand-100/50">Support hours</span>
-                  <span className="text-brand-100">Every day, 9:00 – 21:00</span>
+                  <span className="text-brand-100">Open 24/7 – Every day</span>
                 </span>
               </li>
             </ul>
