@@ -231,7 +231,7 @@ export default function Footer() {
                   <PhoneIcon className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
                   <span>
                     <span className="block text-brand-100/50">Call us</span>
-                    <span className="text-brand-100">+250 7917 - 0544</span>
+                    <span className="text-brand-100">+250 791-170-544-7</span>
                   </span>
                 </a>
               </li>
