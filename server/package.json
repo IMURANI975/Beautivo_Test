@@ -6,16 +6,15 @@
   "type": "module",
   "main": "src/server.js",
   "scripts": {
-    "dev": "node --watch src/server.js",
-    "dev:nodemon": "nodemon",
-    "start": "node src/server.js",
-    "migrate": "node db/migrate.js",
-    "seed": "node scripts/seedProfessionals.js",
-    "create-admin": "node scripts/createAdmin.js",
-    "test:email": "node scripts/testBrevoEmail.js",
-    "test": "node --test",
-    "lint": "eslint src/"
-  },
+  "dev": "node --watch src/server.js",
+  "start": "node src/server.js",
+  "migrate": "node db/migrate.js",
+  "seed": "node scripts/seedProfessionals.js",
+  "create-admin": "node scripts/createAdmin.js",
+  "test:email": "node scripts/testBrevoEmail.js",
+  "test": "node --test",
+  "lint": "eslint src/"
+},
   "dependencies": {
     "bcrypt": "^5.1.1",
     "cookie-parser": "^1.4.7",
