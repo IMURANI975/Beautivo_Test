@@ -5,9 +5,11 @@
   "description": "Beautivo API server",
   "type": "module",
   "main": "src/server.js",
-  "scripts": {
+  
+"scripts": {
   "dev": "node --watch src/server.js",
   "start": "node src/server.js",
+  "build": "node --check src/server.js",
   "migrate": "node db/migrate.js",
   "seed": "node scripts/seedProfessionals.js",
   "create-admin": "node scripts/createAdmin.js",
